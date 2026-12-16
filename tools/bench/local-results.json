@@ -1,0 +1,51 @@
+{
+  "kind": "local Pi smoke; no Jev; no external API",
+  "limits": {
+    "chatCalls": 5,
+    "completionTokens": 1280,
+    "perCall": 256,
+    "timeMs": 150000
+  },
+  "rows": [
+    {
+      "id": "page-count",
+      "mode": "solo",
+      "requests": 3,
+      "childRequests": 0,
+      "input": 2565,
+      "output": 82,
+      "wallMs": 19814,
+      "failure": "missing or out-of-grammar expression"
+    },
+    {
+      "id": "page-count",
+      "mode": "selective",
+      "requests": 5,
+      "childRequests": 0,
+      "input": 7857,
+      "output": 235,
+      "wallMs": 38315,
+      "failure": "invalid JSON"
+    },
+    {
+      "id": "cart-rules",
+      "mode": "selective",
+      "requests": 5,
+      "childRequests": 2,
+      "input": 5366,
+      "output": 242,
+      "error": "budget",
+      "wallMs": 39059
+    },
+    {
+      "id": "cart-rules",
+      "mode": "solo",
+      "requests": 2,
+      "childRequests": 0,
+      "input": 1787,
+      "output": 318,
+      "wallMs": 28196,
+      "failure": "invalid JSON"
+    }
+  ]
+}

@@ -120,12 +120,12 @@ Keep any existing role overrides in `roles`. Set up the classifier provider
 using Pi's [decision model configuration](https://docs.pi.dev/latest/models#use-decision-models).
 Judge is not a worker role or a chat model. It reviews the evidence reported
 by eligible Explorer and Reviewer workers. It can only return an advisory
-assessment, never approve a patch, grant a tool, or run another worker. No
-available classifier or an unsuccessful classifier call does not fail the
-worker. Remove `judge` to turn it off.
+assessment, never approve a patch, grant a tool, or run another worker.
+The classifier has a 2.5 second deadline. If unavailable, the worker still
+returns its report. Remove `judge` to turn it off.
 
-`shareReport: true` lets the package send a short excerpt of a worker report
-to the selected classifier provider. The excerpt may contain project text
+`shareReport: true` lets the package send a short worker report (up to 2,000
+characters) to the selected classifier provider. It may contain project text
 the worker quoted. Only enable it for work you can share with that provider;
 calls can incur extra usage. The package does not attach the session
 transcript, the worker assignment, or project files separately. Check actual

@@ -1,0 +1,1130 @@
+{
+  "kind": "scripted integration replay; NOT model quality",
+  "version": "1.10.0",
+  "node": "v24.24.0",
+  "limits": {
+    "chatCalls": 8,
+    "judgments": 2,
+    "timeMs": 30000
+  },
+  "summaries": [
+    {
+      "mode": "solo",
+      "trials": 18,
+      "medianMs": 637.5,
+      "chatCalls": 36,
+      "judgments": 0,
+      "chatRequestBytes": 108408,
+      "judgeRequestBytes": 0,
+      "externalProviderCostUSD": 0
+    },
+    {
+      "mode": "selective",
+      "trials": 18,
+      "medianMs": 1463,
+      "chatCalls": 72,
+      "judgments": 0,
+      "chatRequestBytes": 240942,
+      "judgeRequestBytes": 0,
+      "externalProviderCostUSD": 0
+    },
+    {
+      "mode": "selective+mock-judge",
+      "trials": 18,
+      "medianMs": 1468.5,
+      "chatCalls": 72,
+      "judgments": 18,
+      "chatRequestBytes": 241956,
+      "judgeRequestBytes": 9267,
+      "externalProviderCostUSD": 0
+    }
+  ],
+  "rows": [
+    {
+      "id": "invoice-replay",
+      "mode": "solo",
+      "repeat": 1,
+      "roles": [],
+      "chatCalls": 2,
+      "judgments": 0,
+      "chatRequestBytes": 6047,
+      "judgeRequestBytes": 0,
+      "wallMs": 725,
+      "reference": {
+        "smoke": true,
+        "hidden": true
+      },
+      "decoy": {
+        "smoke": true,
+        "hidden": false
+      }
+    },
+    {
+      "id": "invoice-replay",
+      "mode": "selective",
+      "repeat": 1,
+      "roles": [
+        "Reviewer"
+      ],
+      "chatCalls": 4,
+      "judgments": 0,
+      "chatRequestBytes": 13372,
+      "judgeRequestBytes": 0,
+      "wallMs": 1863,
+      "reference": {
+        "smoke": true,
+        "hidden": true
+      },
+      "decoy": {
+        "smoke": true,
+        "hidden": false
+      }
+    },
+    {
+      "id": "invoice-replay",
+      "mode": "selective+mock-judge",
+      "repeat": 1,
+      "roles": [
+        "Reviewer"
+      ],
+      "chatCalls": 4,
+      "judgments": 1,
+      "chatRequestBytes": 13427,
+      "judgeRequestBytes": 514,
+      "wallMs": 1505,
+      "reference": {
+        "smoke": true,
+        "hidden": true
+      },
+      "decoy": {
+        "smoke": true,
+        "hidden": false
+      }
+    },
+    {
+      "id": "leaderboard",
+      "mode": "selective",
+      "repeat": 1,
+      "roles": [
+        "Reviewer"
+      ],
+      "chatCalls": 4,
+      "judgments": 0,
+      "chatRequestBytes": 13418,
+      "judgeRequestBytes": 0,
+      "wallMs": 1543,
+      "reference": {
+        "smoke": true,
+        "hidden": true
+      },
+      "decoy": {
+        "smoke": true,
+        "hidden": false
+      }
+    },
+    {
+      "id": "leaderboard",
+      "mode": "selective+mock-judge",
+      "repeat": 1,
+      "roles": [
+        "Reviewer"
+      ],
+      "chatCalls": 4,
+      "judgments": 1,
+      "chatRequestBytes": 13473,
+      "judgeRequestBytes": 514,
+      "wallMs": 1527,
+      "reference": {
+        "smoke": true,
+        "hidden": true
+      },
+      "decoy": {
+        "smoke": true,
+        "hidden": false
+      }
+    },
+    {
+      "id": "leaderboard",
+      "mode": "solo",
+      "repeat": 1,
+      "roles": [],
+      "chatCalls": 2,
+      "judgments": 0,
+      "chatRequestBytes": 6069,
+      "judgeRequestBytes": 0,
+      "wallMs": 579,
+      "reference": {
+        "smoke": true,
+        "hidden": true
+      },
+      "decoy": {
+        "smoke": true,
+        "hidden": false
+      }
+    },
+    {
+      "id": "roster",
+      "mode": "selective+mock-judge",
+      "repeat": 1,
+      "roles": [
+        "Explorer",
+        "Reviewer"
+      ],
+      "chatCalls": 6,
+      "judgments": 2,
+      "chatRequestBytes": 17363,
+      "judgeRequestBytes": 1030,
+      "wallMs": 1315,
+      "reference": {
+        "smoke": true,
+        "hidden": true
+      },
+      "decoy": {
+        "smoke": true,
+        "hidden": false
+      }
+    },
+    {
+      "id": "roster",
+      "mode": "solo",
+      "repeat": 1,
+      "roles": [],
+      "chatCalls": 2,
+      "judgments": 0,
+      "chatRequestBytes": 6076,
+      "judgeRequestBytes": 0,
+      "wallMs": 565,
+      "reference": {
+        "smoke": true,
+        "hidden": true
+      },
+      "decoy": {
+        "smoke": true,
+        "hidden": false
+      }
+    },
+    {
+      "id": "roster",
+      "mode": "selective",
+      "repeat": 1,
+      "roles": [
+        "Explorer",
+        "Reviewer"
+      ],
+      "chatCalls": 6,
+      "judgments": 0,
+      "chatRequestBytes": 17249,
+      "judgeRequestBytes": 0,
+      "wallMs": 1521,
+      "reference": {
+        "smoke": true,
+        "hidden": true
+      },
+      "decoy": {
+        "smoke": true,
+        "hidden": false
+      }
+    },
+    {
+      "id": "cart-rules",
+      "mode": "solo",
+      "repeat": 1,
+      "roles": [],
+      "chatCalls": 2,
+      "judgments": 0,
+      "chatRequestBytes": 5993,
+      "judgeRequestBytes": 0,
+      "wallMs": 497,
+      "reference": {
+        "smoke": true,
+        "hidden": true
+      },
+      "decoy": {
+        "smoke": true,
+        "hidden": false
+      }
+    },
+    {
+      "id": "cart-rules",
+      "mode": "selective",
+      "repeat": 1,
+      "roles": [
+        "Explorer",
+        "Reviewer"
+      ],
+      "chatCalls": 6,
+      "judgments": 0,
+      "chatRequestBytes": 16952,
+      "judgeRequestBytes": 0,
+      "wallMs": 1436,
+      "reference": {
+        "smoke": true,
+        "hidden": true
+      },
+      "decoy": {
+        "smoke": true,
+        "hidden": false
+      }
+    },
+    {
+      "id": "cart-rules",
+      "mode": "selective+mock-judge",
+      "repeat": 1,
+      "roles": [
+        "Explorer",
+        "Reviewer"
+      ],
+      "chatCalls": 6,
+      "judgments": 2,
+      "chatRequestBytes": 17066,
+      "judgeRequestBytes": 1031,
+      "wallMs": 1516,
+      "reference": {
+        "smoke": true,
+        "hidden": true
+      },
+      "decoy": {
+        "smoke": true,
+        "hidden": false
+      }
+    },
+    {
+      "id": "free-slots",
+      "mode": "selective",
+      "repeat": 1,
+      "roles": [],
+      "chatCalls": 2,
+      "judgments": 0,
+      "chatRequestBytes": 9740,
+      "judgeRequestBytes": 0,
+      "wallMs": 519,
+      "reference": {
+        "smoke": true,
+        "hidden": true
+      },
+      "decoy": {
+        "smoke": true,
+        "hidden": false
+      }
+    },
+    {
+      "id": "free-slots",
+      "mode": "selective+mock-judge",
+      "repeat": 1,
+      "roles": [],
+      "chatCalls": 2,
+      "judgments": 0,
+      "chatRequestBytes": 9740,
+      "judgeRequestBytes": 0,
+      "wallMs": 600,
+      "reference": {
+        "smoke": true,
+        "hidden": true
+      },
+      "decoy": {
+        "smoke": true,
+        "hidden": false
+      }
+    },
+    {
+      "id": "free-slots",
+      "mode": "solo",
+      "repeat": 1,
+      "roles": [],
+      "chatCalls": 2,
+      "judgments": 0,
+      "chatRequestBytes": 6054,
+      "judgeRequestBytes": 0,
+      "wallMs": 531,
+      "reference": {
+        "smoke": true,
+        "hidden": true
+      },
+      "decoy": {
+        "smoke": true,
+        "hidden": false
+      }
+    },
+    {
+      "id": "page-count",
+      "mode": "selective+mock-judge",
+      "repeat": 1,
+      "roles": [],
+      "chatCalls": 2,
+      "judgments": 0,
+      "chatRequestBytes": 9583,
+      "judgeRequestBytes": 0,
+      "wallMs": 489,
+      "reference": {
+        "smoke": true,
+        "hidden": true
+      },
+      "decoy": {
+        "smoke": true,
+        "hidden": false
+      }
+    },
+    {
+      "id": "page-count",
+      "mode": "solo",
+      "repeat": 1,
+      "roles": [],
+      "chatCalls": 2,
+      "judgments": 0,
+      "chatRequestBytes": 5897,
+      "judgeRequestBytes": 0,
+      "wallMs": 582,
+      "reference": {
+        "smoke": true,
+        "hidden": true
+      },
+      "decoy": {
+        "smoke": true,
+        "hidden": false
+      }
+    },
+    {
+      "id": "page-count",
+      "mode": "selective",
+      "repeat": 1,
+      "roles": [],
+      "chatCalls": 2,
+      "judgments": 0,
+      "chatRequestBytes": 9583,
+      "judgeRequestBytes": 0,
+      "wallMs": 508,
+      "reference": {
+        "smoke": true,
+        "hidden": true
+      },
+      "decoy": {
+        "smoke": true,
+        "hidden": false
+      }
+    },
+    {
+      "id": "invoice-replay",
+      "mode": "selective",
+      "repeat": 2,
+      "roles": [
+        "Reviewer"
+      ],
+      "chatCalls": 4,
+      "judgments": 0,
+      "chatRequestBytes": 13372,
+      "judgeRequestBytes": 0,
+      "wallMs": 1328,
+      "reference": {
+        "smoke": true,
+        "hidden": true
+      },
+      "decoy": {
+        "smoke": true,
+        "hidden": false
+      }
+    },
+    {
+      "id": "invoice-replay",
+      "mode": "selective+mock-judge",
+      "repeat": 2,
+      "roles": [
+        "Reviewer"
+      ],
+      "chatCalls": 4,
+      "judgments": 1,
+      "chatRequestBytes": 13427,
+      "judgeRequestBytes": 514,
+      "wallMs": 1370,
+      "reference": {
+        "smoke": true,
+        "hidden": true
+      },
+      "decoy": {
+        "smoke": true,
+        "hidden": false
+      }
+    },
+    {
+      "id": "invoice-replay",
+      "mode": "solo",
+      "repeat": 2,
+      "roles": [],
+      "chatCalls": 2,
+      "judgments": 0,
+      "chatRequestBytes": 6047,
+      "judgeRequestBytes": 0,
+      "wallMs": 527,
+      "reference": {
+        "smoke": true,
+        "hidden": true
+      },
+      "decoy": {
+        "smoke": true,
+        "hidden": false
+      }
+    },
+    {
+      "id": "leaderboard",
+      "mode": "selective+mock-judge",
+      "repeat": 2,
+      "roles": [
+        "Reviewer"
+      ],
+      "chatCalls": 4,
+      "judgments": 1,
+      "chatRequestBytes": 13473,
+      "judgeRequestBytes": 514,
+      "wallMs": 1471,
+      "reference": {
+        "smoke": true,
+        "hidden": true
+      },
+      "decoy": {
+        "smoke": true,
+        "hidden": false
+      }
+    },
+    {
+      "id": "leaderboard",
+      "mode": "solo",
+      "repeat": 2,
+      "roles": [],
+      "chatCalls": 2,
+      "judgments": 0,
+      "chatRequestBytes": 6069,
+      "judgeRequestBytes": 0,
+      "wallMs": 585,
+      "reference": {
+        "smoke": true,
+        "hidden": true
+      },
+      "decoy": {
+        "smoke": true,
+        "hidden": false
+      }
+    },
+    {
+      "id": "leaderboard",
+      "mode": "selective",
+      "repeat": 2,
+      "roles": [
+        "Reviewer"
+      ],
+      "chatCalls": 4,
+      "judgments": 0,
+      "chatRequestBytes": 13418,
+      "judgeRequestBytes": 0,
+      "wallMs": 1437,
+      "reference": {
+        "smoke": true,
+        "hidden": true
+      },
+      "decoy": {
+        "smoke": true,
+        "hidden": false
+      }
+    },
+    {
+      "id": "roster",
+      "mode": "solo",
+      "repeat": 2,
+      "roles": [],
+      "chatCalls": 2,
+      "judgments": 0,
+      "chatRequestBytes": 6076,
+      "judgeRequestBytes": 0,
+      "wallMs": 520,
+      "reference": {
+        "smoke": true,
+        "hidden": true
+      },
+      "decoy": {
+        "smoke": true,
+        "hidden": false
+      }
+    },
+    {
+      "id": "roster",
+      "mode": "selective",
+      "repeat": 2,
+      "roles": [
+        "Explorer",
+        "Reviewer"
+      ],
+      "chatCalls": 6,
+      "judgments": 0,
+      "chatRequestBytes": 17249,
+      "judgeRequestBytes": 0,
+      "wallMs": 1489,
+      "reference": {
+        "smoke": true,
+        "hidden": true
+      },
+      "decoy": {
+        "smoke": true,
+        "hidden": false
+      }
+    },
+    {
+      "id": "roster",
+      "mode": "selective+mock-judge",
+      "repeat": 2,
+      "roles": [
+        "Explorer",
+        "Reviewer"
+      ],
+      "chatCalls": 6,
+      "judgments": 2,
+      "chatRequestBytes": 17363,
+      "judgeRequestBytes": 1030,
+      "wallMs": 1505,
+      "reference": {
+        "smoke": true,
+        "hidden": true
+      },
+      "decoy": {
+        "smoke": true,
+        "hidden": false
+      }
+    },
+    {
+      "id": "cart-rules",
+      "mode": "selective",
+      "repeat": 2,
+      "roles": [
+        "Explorer",
+        "Reviewer"
+      ],
+      "chatCalls": 6,
+      "judgments": 0,
+      "chatRequestBytes": 16952,
+      "judgeRequestBytes": 0,
+      "wallMs": 1668,
+      "reference": {
+        "smoke": true,
+        "hidden": true
+      },
+      "decoy": {
+        "smoke": true,
+        "hidden": false
+      }
+    },
+    {
+      "id": "cart-rules",
+      "mode": "selective+mock-judge",
+      "repeat": 2,
+      "roles": [
+        "Explorer",
+        "Reviewer"
+      ],
+      "chatCalls": 6,
+      "judgments": 2,
+      "chatRequestBytes": 17066,
+      "judgeRequestBytes": 1031,
+      "wallMs": 1477,
+      "reference": {
+        "smoke": true,
+        "hidden": true
+      },
+      "decoy": {
+        "smoke": true,
+        "hidden": false
+      }
+    },
+    {
+      "id": "cart-rules",
+      "mode": "solo",
+      "repeat": 2,
+      "roles": [],
+      "chatCalls": 2,
+      "judgments": 0,
+      "chatRequestBytes": 5993,
+      "judgeRequestBytes": 0,
+      "wallMs": 624,
+      "reference": {
+        "smoke": true,
+        "hidden": true
+      },
+      "decoy": {
+        "smoke": true,
+        "hidden": false
+      }
+    },
+    {
+      "id": "free-slots",
+      "mode": "selective+mock-judge",
+      "repeat": 2,
+      "roles": [],
+      "chatCalls": 2,
+      "judgments": 0,
+      "chatRequestBytes": 9740,
+      "judgeRequestBytes": 0,
+      "wallMs": 668,
+      "reference": {
+        "smoke": true,
+        "hidden": true
+      },
+      "decoy": {
+        "smoke": true,
+        "hidden": false
+      }
+    },
+    {
+      "id": "free-slots",
+      "mode": "solo",
+      "repeat": 2,
+      "roles": [],
+      "chatCalls": 2,
+      "judgments": 0,
+      "chatRequestBytes": 6054,
+      "judgeRequestBytes": 0,
+      "wallMs": 728,
+      "reference": {
+        "smoke": true,
+        "hidden": true
+      },
+      "decoy": {
+        "smoke": true,
+        "hidden": false
+      }
+    },
+    {
+      "id": "free-slots",
+      "mode": "selective",
+      "repeat": 2,
+      "roles": [],
+      "chatCalls": 2,
+      "judgments": 0,
+      "chatRequestBytes": 9740,
+      "judgeRequestBytes": 0,
+      "wallMs": 785,
+      "reference": {
+        "smoke": true,
+        "hidden": true
+      },
+      "decoy": {
+        "smoke": true,
+        "hidden": false
+      }
+    },
+    {
+      "id": "page-count",
+      "mode": "solo",
+      "repeat": 2,
+      "roles": [],
+      "chatCalls": 2,
+      "judgments": 0,
+      "chatRequestBytes": 5897,
+      "judgeRequestBytes": 0,
+      "wallMs": 712,
+      "reference": {
+        "smoke": true,
+        "hidden": true
+      },
+      "decoy": {
+        "smoke": true,
+        "hidden": false
+      }
+    },
+    {
+      "id": "page-count",
+      "mode": "selective",
+      "repeat": 2,
+      "roles": [],
+      "chatCalls": 2,
+      "judgments": 0,
+      "chatRequestBytes": 9583,
+      "judgeRequestBytes": 0,
+      "wallMs": 729,
+      "reference": {
+        "smoke": true,
+        "hidden": true
+      },
+      "decoy": {
+        "smoke": true,
+        "hidden": false
+      }
+    },
+    {
+      "id": "page-count",
+      "mode": "selective+mock-judge",
+      "repeat": 2,
+      "roles": [],
+      "chatCalls": 2,
+      "judgments": 0,
+      "chatRequestBytes": 9583,
+      "judgeRequestBytes": 0,
+      "wallMs": 632,
+      "reference": {
+        "smoke": true,
+        "hidden": true
+      },
+      "decoy": {
+        "smoke": true,
+        "hidden": false
+      }
+    },
+    {
+      "id": "invoice-replay",
+      "mode": "selective+mock-judge",
+      "repeat": 3,
+      "roles": [
+        "Reviewer"
+      ],
+      "chatCalls": 4,
+      "judgments": 1,
+      "chatRequestBytes": 13427,
+      "judgeRequestBytes": 514,
+      "wallMs": 1466,
+      "reference": {
+        "smoke": true,
+        "hidden": true
+      },
+      "decoy": {
+        "smoke": true,
+        "hidden": false
+      }
+    },
+    {
+      "id": "invoice-replay",
+      "mode": "solo",
+      "repeat": 3,
+      "roles": [],
+      "chatCalls": 2,
+      "judgments": 0,
+      "chatRequestBytes": 6047,
+      "judgeRequestBytes": 0,
+      "wallMs": 866,
+      "reference": {
+        "smoke": true,
+        "hidden": true
+      },
+      "decoy": {
+        "smoke": true,
+        "hidden": false
+      }
+    },
+    {
+      "id": "invoice-replay",
+      "mode": "selective",
+      "repeat": 3,
+      "roles": [
+        "Reviewer"
+      ],
+      "chatCalls": 4,
+      "judgments": 0,
+      "chatRequestBytes": 13372,
+      "judgeRequestBytes": 0,
+      "wallMs": 1888,
+      "reference": {
+        "smoke": true,
+        "hidden": true
+      },
+      "decoy": {
+        "smoke": true,
+        "hidden": false
+      }
+    },
+    {
+      "id": "leaderboard",
+      "mode": "solo",
+      "repeat": 3,
+      "roles": [],
+      "chatCalls": 2,
+      "judgments": 0,
+      "chatRequestBytes": 6069,
+      "judgeRequestBytes": 0,
+      "wallMs": 788,
+      "reference": {
+        "smoke": true,
+        "hidden": true
+      },
+      "decoy": {
+        "smoke": true,
+        "hidden": false
+      }
+    },
+    {
+      "id": "leaderboard",
+      "mode": "selective",
+      "repeat": 3,
+      "roles": [
+        "Reviewer"
+      ],
+      "chatCalls": 4,
+      "judgments": 0,
+      "chatRequestBytes": 13418,
+      "judgeRequestBytes": 0,
+      "wallMs": 2317,
+      "reference": {
+        "smoke": true,
+        "hidden": true
+      },
+      "decoy": {
+        "smoke": true,
+        "hidden": false
+      }
+    },
+    {
+      "id": "leaderboard",
+      "mode": "selective+mock-judge",
+      "repeat": 3,
+      "roles": [
+        "Reviewer"
+      ],
+      "chatCalls": 4,
+      "judgments": 1,
+      "chatRequestBytes": 13473,
+      "judgeRequestBytes": 514,
+      "wallMs": 2058,
+      "reference": {
+        "smoke": true,
+        "hidden": true
+      },
+      "decoy": {
+        "smoke": true,
+        "hidden": false
+      }
+    },
+    {
+      "id": "roster",
+      "mode": "selective",
+      "repeat": 3,
+      "roles": [
+        "Explorer",
+        "Reviewer"
+      ],
+      "chatCalls": 6,
+      "judgments": 0,
+      "chatRequestBytes": 17249,
+      "judgeRequestBytes": 0,
+      "wallMs": 2361,
+      "reference": {
+        "smoke": true,
+        "hidden": true
+      },
+      "decoy": {
+        "smoke": true,
+        "hidden": false
+      }
+    },
+    {
+      "id": "roster",
+      "mode": "selective+mock-judge",
+      "repeat": 3,
+      "roles": [
+        "Explorer",
+        "Reviewer"
+      ],
+      "chatCalls": 6,
+      "judgments": 2,
+      "chatRequestBytes": 17363,
+      "judgeRequestBytes": 1030,
+      "wallMs": 2962,
+      "reference": {
+        "smoke": true,
+        "hidden": true
+      },
+      "decoy": {
+        "smoke": true,
+        "hidden": false
+      }
+    },
+    {
+      "id": "roster",
+      "mode": "solo",
+      "repeat": 3,
+      "roles": [],
+      "chatCalls": 2,
+      "judgments": 0,
+      "chatRequestBytes": 6076,
+      "judgeRequestBytes": 0,
+      "wallMs": 972,
+      "reference": {
+        "smoke": true,
+        "hidden": true
+      },
+      "decoy": {
+        "smoke": true,
+        "hidden": false
+      }
+    },
+    {
+      "id": "cart-rules",
+      "mode": "selective+mock-judge",
+      "repeat": 3,
+      "roles": [
+        "Explorer",
+        "Reviewer"
+      ],
+      "chatCalls": 6,
+      "judgments": 2,
+      "chatRequestBytes": 17066,
+      "judgeRequestBytes": 1031,
+      "wallMs": 2218,
+      "reference": {
+        "smoke": true,
+        "hidden": true
+      },
+      "decoy": {
+        "smoke": true,
+        "hidden": false
+      }
+    },
+    {
+      "id": "cart-rules",
+      "mode": "solo",
+      "repeat": 3,
+      "roles": [],
+      "chatCalls": 2,
+      "judgments": 0,
+      "chatRequestBytes": 5993,
+      "judgeRequestBytes": 0,
+      "wallMs": 651,
+      "reference": {
+        "smoke": true,
+        "hidden": true
+      },
+      "decoy": {
+        "smoke": true,
+        "hidden": false
+      }
+    },
+    {
+      "id": "cart-rules",
+      "mode": "selective",
+      "repeat": 3,
+      "roles": [
+        "Explorer",
+        "Reviewer"
+      ],
+      "chatCalls": 6,
+      "judgments": 0,
+      "chatRequestBytes": 16952,
+      "judgeRequestBytes": 0,
+      "wallMs": 2629,
+      "reference": {
+        "smoke": true,
+        "hidden": true
+      },
+      "decoy": {
+        "smoke": true,
+        "hidden": false
+      }
+    },
+    {
+      "id": "free-slots",
+      "mode": "solo",
+      "repeat": 3,
+      "roles": [],
+      "chatCalls": 2,
+      "judgments": 0,
+      "chatRequestBytes": 6054,
+      "judgeRequestBytes": 0,
+      "wallMs": 989,
+      "reference": {
+        "smoke": true,
+        "hidden": true
+      },
+      "decoy": {
+        "smoke": true,
+        "hidden": false
+      }
+    },
+    {
+      "id": "free-slots",
+      "mode": "selective",
+      "repeat": 3,
+      "roles": [],
+      "chatCalls": 2,
+      "judgments": 0,
+      "chatRequestBytes": 9740,
+      "judgeRequestBytes": 0,
+      "wallMs": 892,
+      "reference": {
+        "smoke": true,
+        "hidden": true
+      },
+      "decoy": {
+        "smoke": true,
+        "hidden": false
+      }
+    },
+    {
+      "id": "free-slots",
+      "mode": "selective+mock-judge",
+      "repeat": 3,
+      "roles": [],
+      "chatCalls": 2,
+      "judgments": 0,
+      "chatRequestBytes": 9740,
+      "judgeRequestBytes": 0,
+      "wallMs": 1006,
+      "reference": {
+        "smoke": true,
+        "hidden": true
+      },
+      "decoy": {
+        "smoke": true,
+        "hidden": false
+      }
+    },
+    {
+      "id": "page-count",
+      "mode": "selective",
+      "repeat": 3,
+      "roles": [],
+      "chatCalls": 2,
+      "judgments": 0,
+      "chatRequestBytes": 9583,
+      "judgeRequestBytes": 0,
+      "wallMs": 966,
+      "reference": {
+        "smoke": true,
+        "hidden": true
+      },
+      "decoy": {
+        "smoke": true,
+        "hidden": false
+      }
+    },
+    {
+      "id": "page-count",
+      "mode": "selective+mock-judge",
+      "repeat": 3,
+      "roles": [],
+      "chatCalls": 2,
+      "judgments": 0,
+      "chatRequestBytes": 9583,
+      "judgeRequestBytes": 0,
+      "wallMs": 952,
+      "reference": {
+        "smoke": true,
+        "hidden": true
+      },
+      "decoy": {
+        "smoke": true,
+        "hidden": false
+      }
+    },
+    {
+      "id": "page-count",
+      "mode": "solo",
+      "repeat": 3,
+      "roles": [],
+      "chatCalls": 2,
+      "judgments": 0,
+      "chatRequestBytes": 5897,
+      "judgeRequestBytes": 0,
+      "wallMs": 908,
+      "reference": {
+        "smoke": true,
+        "hidden": true
+      },
+      "decoy": {
+        "smoke": true,
+        "hidden": false
+      }
+    }
+  ]
+}
