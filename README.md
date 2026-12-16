@@ -42,15 +42,15 @@ Start a new Pi session and try:
 > to check the error paths. Do both in parallel. Wait for both results, then
 > explain the highest-risk issue with file and line references.
 
-Standalone defaults to one manual confirmation per launch. To let the model
-choose when to delegate for one Pi process, explicitly opt in when starting it:
+Standalone defaults to **Auto**, so the model can delegate independent work
+without asking each time. To require confirmation per launch for one Pi process:
 
 ```sh
-ZERON_PI_WORKERS_MODE=auto pi
+ZERON_PI_WORKERS_MODE=manual pi
 ```
 
-In PowerShell, run `$env:ZERON_PI_WORKERS_MODE = 'auto'; pi`, then
-`Remove-Item Env:ZERON_PI_WORKERS_MODE` to return the shell to its default.
+In PowerShell, run `$env:ZERON_PI_WORKERS_MODE = 'manual'; pi`, then
+`Remove-Item Env:ZERON_PI_WORKERS_MODE` to restore Auto in that shell.
 This setting does not override Zeron's own controls. Auto may issue extra
 model requests. It runs independent foreground launches concurrently up to the
 same two-worker limit; Manual serializes approval dialogs. For Manual
@@ -99,6 +99,37 @@ available only through an extension may not work.
 Choosing a different provider sends that worker's task and any project
 content it reads to that provider and can incur separate charges. Manual
 approval shows the route; Auto uses these settings without asking each time.
+
+## Optional advisory Judge
+
+Judge is off by default. On Pi versions that expose the classifier API, add
+this optional setting to the same profile file:
+
+```json
+{
+  "roles": {},
+  "judge": {
+    "provider": "typesafe",
+    "model": "jev-latest",
+    "shareReport": true
+  }
+}
+```
+
+Keep any existing role overrides in `roles`. Set up the classifier provider
+using Pi's [decision model configuration](https://docs.pi.dev/latest/models#use-decision-models).
+Judge is not a worker role or a chat model. It reviews the evidence reported
+by eligible Explorer and Reviewer workers. It can only return an advisory
+assessment, never approve a patch, grant a tool, or run another worker.
+The classifier has a 2.5 second deadline. If unavailable, the worker still
+returns its report. Remove `judge` to turn it off.
+
+`shareReport: true` lets the package send a short worker report (up to 2,000
+characters) to the selected classifier provider. It may contain project text
+the worker quoted. Only enable it for work you can share with that provider;
+calls can incur extra usage. The package does not attach the session
+transcript, the worker assignment, or project files separately. Check actual
+tests before claiming a fix.
 
 ## In Zeron
 
