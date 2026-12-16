@@ -42,15 +42,15 @@ Start a new Pi session and try:
 > to check the error paths. Do both in parallel. Wait for both results, then
 > explain the highest-risk issue with file and line references.
 
-Standalone defaults to one manual confirmation per launch. To let the model
-choose when to delegate for one Pi process, explicitly opt in when starting it:
+Standalone defaults to **Auto**, so the model can delegate independent work
+without asking each time. To require confirmation per launch for one Pi process:
 
 ```sh
-ZERON_PI_WORKERS_MODE=auto pi
+ZERON_PI_WORKERS_MODE=manual pi
 ```
 
-In PowerShell, run `$env:ZERON_PI_WORKERS_MODE = 'auto'; pi`, then
-`Remove-Item Env:ZERON_PI_WORKERS_MODE` to return the shell to its default.
+In PowerShell, run `$env:ZERON_PI_WORKERS_MODE = 'manual'; pi`, then
+`Remove-Item Env:ZERON_PI_WORKERS_MODE` to restore Auto in that shell.
 This setting does not override Zeron's own controls. Auto may issue extra
 model requests. It runs independent foreground launches concurrently up to the
 same two-worker limit; Manual serializes approval dialogs. For Manual

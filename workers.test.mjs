@@ -88,7 +88,7 @@ test("reader limits, relative paths, private config, no shell, links and travers
   }
 });
 
-test("standalone is manual, confirms, and cannot duplicate Zeron's injected copy", async t => {
+test("standalone explicit manual confirms, and cannot duplicate Zeron's injected copy", async t => {
   const {pi,ctx,tools,commands,notices,handlers,call} = fixture(t);
   replace(t,process.env,"ZERON_PI_WORKERS_MODE","manual");
   replace(t,process.env,"ZERON_PI_WORKERS_HOST","1");
@@ -292,8 +292,9 @@ test("standalone caches its successful version probe and lists/stops only this s
   assert.equal(readFileSync(path.join(f.ctx.cwd,"version-count.txt"),"utf8"),"probe\n");
 });
 
-test("standalone auto needs an explicit startup opt-in; host manual ignores it", async t => {
+test("standalone defaults to auto; host manual overrides the standalone setting", async t => {
   replace(t,process.env,"ZERON_PI_WORKERS_MODE","auto");
+  delete process.env.ZERON_PI_WORKERS_MODE;
   const local = fixture(t);
   childFixture(t,local);
   const oldCwd = process.cwd();
@@ -306,6 +307,7 @@ test("standalone auto needs an explicit startup opt-in; host manual ignores it",
   assert.match(local.handlers.before_agent_start({systemPrompt:""}).systemPrompt,/Proactively/);
   assert.equal((await local.call("pi_spawn_agent",{role:"Planner",task:"plan",background:false})).status,"done");
 
+  process.env.ZERON_PI_WORKERS_MODE = "auto";
   const host = fixture(t);
   registerWorkers(host.pi,{mode:"manual"});
   assert.equal(host.tools.pi_spawn_agent.executionMode,"sequential");

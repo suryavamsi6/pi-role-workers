@@ -329,7 +329,7 @@ export function registerWorkers(pi, config) {
   let session, socket, closed = false, runs = 0, pending = 0;
   // Host grants are authoritative. Only a standalone Pi launch may use
   // an explicit environment opt-in; no project file or model tool enables it.
-  const automatic = config ? config.mode === "auto" : process.env.ZERON_PI_WORKERS_MODE === "auto";
+  const automatic = config ? config.mode === "auto" : (process.env.ZERON_PI_WORKERS_MODE ?? "auto") === "auto";
   const emit = event => {
     if (config && !closed)
       session.ui.notify("zeron-pi-worker:" + config.nonce + ":" + JSON.stringify(event), "info");
