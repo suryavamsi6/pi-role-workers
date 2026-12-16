@@ -100,6 +100,37 @@ Choosing a different provider sends that worker's task and any project
 content it reads to that provider and can incur separate charges. Manual
 approval shows the route; Auto uses these settings without asking each time.
 
+## Optional advisory Judge
+
+Judge is off by default. On Pi versions that expose the classifier API, add
+this optional setting to the same profile file:
+
+```json
+{
+  "roles": {},
+  "judge": {
+    "provider": "typesafe",
+    "model": "jev-latest",
+    "shareReport": true
+  }
+}
+```
+
+Keep any existing role overrides in `roles`. Set up the classifier provider
+using Pi's [decision model configuration](https://docs.pi.dev/latest/models#use-decision-models).
+Judge is not a worker role or a chat model. It reviews the evidence reported
+by eligible Explorer and Reviewer workers. It can only return an advisory
+assessment, never approve a patch, grant a tool, or run another worker. No
+available classifier or an unsuccessful classifier call does not fail the
+worker. Remove `judge` to turn it off.
+
+`shareReport: true` lets the package send a short excerpt of a worker report
+to the selected classifier provider. The excerpt may contain project text
+the worker quoted. Only enable it for work you can share with that provider;
+calls can incur extra usage. The package does not attach the session
+transcript, the worker assignment, or project files separately. Check actual
+tests before claiming a fix.
+
 ## In Zeron
 
 Under **Settings → Providers → Pi → Native subagents**, enable native workers.
