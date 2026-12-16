@@ -1,0 +1,31 @@
+{
+  "kind": "local Pi smoke; no Jev; no external API",
+  "limits": {
+    "chatCalls": 5,
+    "completionTokens": 1280,
+    "perCall": 256,
+    "timeMs": 150000
+  },
+  "rows": [
+    {
+      "id": "page-count",
+      "mode": "solo",
+      "requests": 1,
+      "childRequests": 0,
+      "input": 832,
+      "output": 23,
+      "wallMs": 18808,
+      "failure": "missing or out-of-grammar expression"
+    },
+    {
+      "id": "page-count",
+      "mode": "selective",
+      "requests": 1,
+      "childRequests": 0,
+      "input": 1418,
+      "output": 23,
+      "wallMs": 23991,
+      "failure": "missing or out-of-grammar expression"
+    }
+  ]
+}

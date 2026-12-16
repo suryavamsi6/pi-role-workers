@@ -78,7 +78,9 @@ async function trial(task,mode){
   return row;
 }
 const rows=[];
-for(const task of [tasks[0],tasks[2]])for(const mode of task===tasks[0]?['solo','selective']:['selective','solo']){
+const selected=[tasks[0],tasks[2]].filter(task=>!process.env.BENCH_TASK || task.id===process.env.BENCH_TASK);
+if(!selected.length) throw Error("BENCH_TASK must be page-count or cart-rules");
+for(const task of selected)for(const mode of task===tasks[0]?['solo','selective']:['selective','solo']){
   const row=await trial(task,mode);
   console.error(JSON.stringify(row));rows.push(row);
   if(row.error && !row.input)break;

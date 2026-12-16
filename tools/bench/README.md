@@ -80,3 +80,19 @@ necessarily distinct agents. No generated submission reached the held-out
 assertions. Fenced JSON was already accepted by the same parser in both arms.
 The extra overhead was real in this smoke, but the format failures and small
 sample make it unsuitable for conclusions about coding accuracy.
+## Additional one-fixture Qwen3-4B check
+
+Repeat the same local server command with
+[Qwen3-4B-Q4_K_M.gguf](https://huggingface.co/Qwen/Qwen3-4B-GGUF)
+(SHA-256 `7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5`)
+in place of the 1.7B model, keeping alias `qwen3-local` and server flags.
+
+```sh
+BENCH_TASK=page-count node tools/bench/local.mjs > local-4b.json
+```
+
+[Recorded pair](local-4b-results.json): solo and selective both failed the
+expression contract before the code tests ran. Neither spawned a worker.
+Solo took 18.808 s and 832 input tokens; selective took 23.991 s and 1,418
+input tokens. Both generated 23 tokens. This single pair is not an
+effectiveness comparison for active worker delegation.
